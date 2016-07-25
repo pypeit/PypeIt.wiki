@@ -6,7 +6,7 @@
 
 !! = not yet implemented
 
-* Loop on Detectors
+# Loop on Detectors
 * Get ampsec
 * Bias
 * BPM
